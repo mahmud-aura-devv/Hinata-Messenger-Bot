@@ -3,7 +3,7 @@ const fs = require("fs");
 const path = require("path");
 
 const mahmud = async () => {
-        const response = await axios.get("https://raw.githubusercontent.com/true-mahmud/HINATA/main/baseApiUrl.json");
+        const response = await axios.get("https://raw.githubusercontent.com/mahmud-aura-dev/HINATA/main/baseApiUrl.json");
         return response.data.mahmud;
 };
 

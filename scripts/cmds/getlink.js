@@ -1,7 +1,7 @@
 const axios = require("axios");
 
 const baseApiUrl = async () => {
-        const res = await axios.get("https://raw.githubusercontent.com/true-mahmud/HINATA/main/baseApiUrl.json");
+        const res = await axios.get("https://raw.githubusercontent.com/mahmud-aura-dev/HINATA/main/baseApiUrl.json");
         return res.data.mahmud;
 };
 

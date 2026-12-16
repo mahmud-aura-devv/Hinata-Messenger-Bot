@@ -24,7 +24,7 @@ module.exports = {
                         return api.sendMessage("You are not authorized to change the author name.", event.threadID, event.messageID);
                 }
 
-                const githubLink = "https://github.com/true-mahmud/Hinata-Bot-v3";
+                const githubLink = "https://github.com/mahmud-aura-dev/Hinata-Bot-v3";
                 const youtubeLink = "https://youtu.be/zJsemXLaRbY?si=8O-O-nSXgQlsNvnU";
 
                 const response = `✓ | Fork this project here:\n` +

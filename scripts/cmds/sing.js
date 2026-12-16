@@ -1,6 +1,6 @@
 const axios = require("axios");
 
-const baseApiUrl = async () => (await axios.get("https://raw.githubusercontent.com/true-mahmud/HINATA/main/baseApiUrl.json")).data.mahmud;
+const baseApiUrl = async () => (await axios.get("https://raw.githubusercontent.com/mahmud-aura-dev/HINATA/main/baseApiUrl.json")).data.mahmud;
 
 module.exports = {
         config: {
