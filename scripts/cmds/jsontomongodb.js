@@ -4,7 +4,7 @@ module.exports = {
 	config: {
 		name: "jsontomongodb",
 		aliases: ["jsontomongo"],
-		version: "3.5",
+		version: "5.5",
 		author: "NTKhang",
 		countDown: 5,
 		role: 2,

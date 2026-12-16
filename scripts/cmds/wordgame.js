@@ -14,7 +14,7 @@ module.exports = {
   config: {
     name: "wordgame",
     aliases: ["wordguss", "word"],
-    version: "3.0",
+    version: "5.0",
     author: "MahMUD",
     role: 0,
     reward: 100,

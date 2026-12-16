@@ -6,7 +6,7 @@ const dirBootLogTemp = `${__dirname}/tmp/rebootUpdated.txt`;
 module.exports = {
 	config: {
 		name: "update",
-		version: "4.7",
+		version: "6.7",
 		author: "MahMUD",
 		role: 2,
 		description: {

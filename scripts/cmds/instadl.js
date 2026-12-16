@@ -10,7 +10,7 @@ module.exports = {
         config: {
                 name: "instagramdl",
                 aliases: ["igdl", "instadl"],
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

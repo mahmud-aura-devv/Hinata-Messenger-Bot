@@ -10,7 +10,7 @@ const baseApiUrl = async () => {
 module.exports = {
         config: {
                 name: "fluxpro",
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD",
                 countDown: 15,
                 role: 0,

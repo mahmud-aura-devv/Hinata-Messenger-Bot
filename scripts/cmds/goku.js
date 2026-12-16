@@ -15,7 +15,7 @@ const response = await axios.get("https://raw.githubusercontent.com/mahmud-aura-
 module.exports = {
   config: {
     name: "goku",
-    version: "3.7",
+    version: "5.7",
     role: 0,
     author: "MahMUD",
     category: "anime",

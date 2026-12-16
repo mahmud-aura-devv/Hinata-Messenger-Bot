@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "anisearch",
                 aliases: ["animesr", "anisr"],
-                version: "6.7",
+                version: "8.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

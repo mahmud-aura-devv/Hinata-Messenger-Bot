@@ -3,7 +3,7 @@ const { getTime } = global.utils;
 module.exports = {
 	config: {
 		name: "warn",
-		version: "3.8",
+		version: "5.8",
 		author: "NTKhang",
 		countDown: 5,
 		role: 0,

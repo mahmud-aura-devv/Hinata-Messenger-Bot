@@ -10,7 +10,7 @@ const mahmud = async () => {
 module.exports = {
         config: {
                 name: "invert",
-                version: "4.7",
+                version: "6.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "caption",
                 aliases: ["cp", "ক্যাপশন"],
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD",
                 countDown: 5,
                 role: 0,

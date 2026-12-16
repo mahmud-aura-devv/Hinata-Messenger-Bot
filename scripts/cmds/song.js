@@ -10,7 +10,7 @@ const baseApiUrl = async () => {
 module.exports = {
         config: {
                 name: "song",
-                version: "4.8",
+                version: "6.8",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

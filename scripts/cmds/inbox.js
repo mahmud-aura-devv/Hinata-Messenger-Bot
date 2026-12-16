@@ -2,7 +2,7 @@ module.exports = {
         config: {
                 name: "inbox",
                 aliases: ["in", "ইনবক্স"],
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD",
                 countDown: 5,
                 role: 0,

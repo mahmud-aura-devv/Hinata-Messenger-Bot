@@ -27,7 +27,7 @@ function isURL(str) {
 module.exports = {
 	config: {
 		name: "cmd",
-		version: "3.17",
+		version: "5.17",
 		author: "NTKhang",
 		countDown: 5,
 		role: 2,

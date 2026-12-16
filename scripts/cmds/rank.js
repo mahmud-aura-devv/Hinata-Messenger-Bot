@@ -21,7 +21,7 @@ global.client.makeRankCard = makeRankCard;
 module.exports = {
 	config: {
 		name: "rank",
-		version: "3.7",
+		version: "5.7",
 		author: "NTKhang",
 		countDown: 5,
 		role: 0,

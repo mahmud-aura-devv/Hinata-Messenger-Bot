@@ -5,7 +5,7 @@ module.exports = {
 	config: {
 		name: "delete",
     aliases: ["del"],
-		version: "3.7",
+		version: "5.7",
 		author: "MahMUD",
 		countDown: 10,
 		role: 2,

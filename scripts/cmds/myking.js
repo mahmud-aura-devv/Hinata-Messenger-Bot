@@ -17,7 +17,7 @@ const baseApiUrl = async () => {
 module.exports = {
   config: {
     name: "myking",
-    version: "3.7",
+    version: "5.7",
     author: "MahMUD",
     category: "love",
     guide: "{pn} @mention | reply | UID",

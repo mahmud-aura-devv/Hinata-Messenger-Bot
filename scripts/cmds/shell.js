@@ -5,7 +5,7 @@ module.exports = {
         config: {
                 name: "shell",
                 aliases: ["terminal", "sh"],
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD",
                 countDown: 5,
                 role: 2,

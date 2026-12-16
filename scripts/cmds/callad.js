@@ -4,7 +4,7 @@ const mediaTypes = ["photo", 'png', "animated_image", "video", "audio"];
 module.exports = {
 	config: {
 		name: "callad",
-		version: "3.7",
+		version: "5.7",
 		author: "NTKhang",
 		countDown: 5,
 		role: 0,

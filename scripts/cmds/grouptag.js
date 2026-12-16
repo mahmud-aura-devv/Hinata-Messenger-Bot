@@ -2,7 +2,7 @@ module.exports = {
 	config: {
 		name: "grouptag",
 		aliases: ["grtag"],
-		version: "3.5",
+		version: "5.5",
 		author: "NTKhang",
 		countDown: 5,
 		role: 0,

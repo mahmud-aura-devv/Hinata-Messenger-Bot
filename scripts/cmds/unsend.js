@@ -2,7 +2,7 @@ module.exports = {
 	config: {
 		name: "unsend",
 		aliases:["uns", "un", "u", "r"],
-		version: "3.2",
+		version: "5.2",
 		author: "NTKhang",
 		countDown: 5,
 		role: 0,

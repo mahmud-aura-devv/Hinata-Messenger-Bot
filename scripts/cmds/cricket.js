@@ -14,7 +14,7 @@ module.exports = {
   config: {
     name: "cricketgame",
     aliases: ["cricket"],
-    version: "3.7",
+    version: "5.7",
     author: "MahMUD",
     countDown: 10,
     role: 0,

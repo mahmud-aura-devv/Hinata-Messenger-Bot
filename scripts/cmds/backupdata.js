@@ -3,7 +3,7 @@ const fs = require("fs-extra");
 module.exports = {
 	config: {
 		name: "backupdata",
-		version: "3.3",
+		version: "5.3",
 		author: "NTKhang",
 		countDown: 5,
 		role: 2,

@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "ffqz2",
                 aliases: ["ffquiz2", "freefire2", "freefireqz2"],
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

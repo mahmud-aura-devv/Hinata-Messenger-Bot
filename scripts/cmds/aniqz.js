@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "animequiz",
                 aliases: ["aniqz"],
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

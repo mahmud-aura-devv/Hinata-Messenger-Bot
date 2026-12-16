@@ -11,7 +11,7 @@ module.exports = {
         config: {
                 name: "removebg",
                 aliases: ["rmbg", "rbg"],
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

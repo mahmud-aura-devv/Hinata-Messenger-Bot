@@ -11,7 +11,7 @@ module.exports = {
         config: {
                 name: "cow",
                 aliases: ["goru"],
-                version: "4.7",
+                version: "6.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

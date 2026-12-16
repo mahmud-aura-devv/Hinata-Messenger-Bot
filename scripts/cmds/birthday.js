@@ -14,7 +14,7 @@ module.exports = {
   config: {
     name: "birthday",
     aliases: ["wish"],
-    version: "3.7",
+    version: "5.7",
     role: 0,
     author: "MahMUD",
     category: "love",

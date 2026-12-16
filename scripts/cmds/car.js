@@ -11,7 +11,7 @@ module.exports = {
         config: {
                 name: "car",
                 aliases: ["carvideo", "carvid", "গাড়ি"],
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

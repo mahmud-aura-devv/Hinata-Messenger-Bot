@@ -16,7 +16,7 @@ module.exports = {
   config: {
     name: "bike",
     aliases: ["bikevideo", "bikevid"],
-    version: "3.7",
+    version: "5.7",
     role: 0,
     author: "MahMUD",
     category: "media",

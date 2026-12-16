@@ -4,7 +4,7 @@ module.exports = {
 	config: {
 		name: "setavt",
 		aliases: ["changeavt", "setavatar"],
-		version: "3.3",
+		version: "5.3",
 		author: "NTKhang",
 		countDown: 5,
 		role: 2,

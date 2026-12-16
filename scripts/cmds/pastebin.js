@@ -10,7 +10,7 @@ const baseApiUrl = async () => {
 module.exports = {
         config: {
                 name: "pastebin",
-                version: "4.7",
+                version: "6.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

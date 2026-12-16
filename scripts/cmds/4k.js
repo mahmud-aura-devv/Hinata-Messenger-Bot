@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "4k",
                 aliases: ["hd", "enhance", "upscale"],
-                version: "5.7",
+                version: "7.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

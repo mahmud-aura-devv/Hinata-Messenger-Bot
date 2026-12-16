@@ -23,7 +23,7 @@ const baseApiUrl = async () => {
 module.exports.config = {
     name: "baby",
     aliases: ["bby", "bbu", "jan", "janu", "wifey", "bot", "hinata", "hina"],
-    version: "7.0.8",
+    version: "9.0.8",
     author: "MahMUD",
     countDown: 0,
     role: 0,

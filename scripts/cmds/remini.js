@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "remini",
                 aliases: [],
-                version: "5.7",
+                version: "7.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

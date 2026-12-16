@@ -11,7 +11,7 @@ module.exports = {
         config: {
                 name: "ytb",
                 aliases: ["youtube", "yt"],
-                version: "4.0.7",
+                version: "6.0.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

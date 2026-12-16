@@ -8,7 +8,7 @@ const baseApiUrl = async () => {
 module.exports = {
         config: {
                 name: "gpt",
-                version: "5.7",
+                version: "7.7",
                 author: "MahMUD",
                 countDown: 5,
                 role: 0,

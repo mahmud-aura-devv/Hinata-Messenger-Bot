@@ -11,7 +11,7 @@ module.exports = {
         config: {
                 name: "ghibli",
                 aliases: ["ghib", "ghibliart"],
-                version: "3.7",
+                version: "5.7",
                 author: "MahMUD", // credit Change dile thapramu kintu.
                 countDown: 10,
                 role: 0,
