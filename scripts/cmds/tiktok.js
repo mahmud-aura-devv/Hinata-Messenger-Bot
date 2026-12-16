@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "tiktok",
                 aliases: ["tt", "tik"],
-                version: "3.8",
+                version: "5.8",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

@@ -4,7 +4,7 @@ module.exports = {
 	config: {
 		name: "texttoimage",
 		aliases: ["midjourney", "openjourney", "text2image"],
-		version: "1.3",
+		version: "3.3",
 		author: "NTKhang",
 		countDown: 5,
 		role: 0,

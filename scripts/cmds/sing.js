@@ -5,7 +5,7 @@ const baseApiUrl = async () => (await axios.get("https://raw.githubusercontent.c
 module.exports = {
         config: {
                 name: "sing",
-                version: "5.5",
+                version: "7.5",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

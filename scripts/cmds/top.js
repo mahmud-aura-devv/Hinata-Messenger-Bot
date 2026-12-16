@@ -3,7 +3,7 @@ const axios = require("axios");
 module.exports = {
   config: {
     name: "top",
-    version: "1.7",
+    version: "3.7",
     author: "MahMUD",
     role: 0,
     category: "economy",

@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "font",
                 aliases: ["style"],
-                version: "2.7",
+                version: "4.7",
                 author: "MahMUD",
                 countDown: 5,
                 role: 0,

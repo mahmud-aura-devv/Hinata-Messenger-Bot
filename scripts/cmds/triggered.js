@@ -11,7 +11,7 @@ module.exports = {
         config: {
                 name: "trigger",
                 aliases: ["triggered"],
-                version: "2.7",
+                version: "4.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

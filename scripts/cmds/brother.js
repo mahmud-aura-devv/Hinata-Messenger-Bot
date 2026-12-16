@@ -11,7 +11,7 @@ module.exports = {
         config: {
                 name: "brother",
                 aliases: ["bro", "ভাই"],
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 5,
                 role: 0,

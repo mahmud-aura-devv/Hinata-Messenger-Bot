@@ -8,7 +8,7 @@ const baseApiUrl = async () => {
 module.exports = {
   config: {
     name: "time",
-    version: "1.7",
+    version: "3.7",
     author: "MahMUD",
     countDown: 2,
     role: 0,

@@ -22,7 +22,7 @@ module.exports = {
 	config: {
 		name: "guessnumber",
 		aliases: ["guessnum"],
-		version: "1.1",
+		version: "3.1",
 		author: "NTKhang",
 		countDown: 5,
 		role: 0,

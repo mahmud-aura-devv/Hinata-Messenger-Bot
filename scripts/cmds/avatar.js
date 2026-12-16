@@ -5,7 +5,7 @@ module.exports = {
 	config: {
 		name: "avatar",
 		author: "NTKhang",
-		version: "1.6",
+		version: "3.6",
 		cooldowns: 5,
 		role: 0,
 		description: {

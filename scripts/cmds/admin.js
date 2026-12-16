@@ -4,7 +4,7 @@ const { writeFileSync } = require("fs-extra");
 module.exports = {
         config: {
                 name: "admin",
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 5,
                 role: 2,

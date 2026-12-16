@@ -11,7 +11,7 @@ module.exports = {
         config: {
                 name: "video",
                 aliases: ["v"],
-                version: "2.7",
+                version: "4.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

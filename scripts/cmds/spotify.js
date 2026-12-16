@@ -8,7 +8,7 @@ const mahmud = async () => {
 module.exports = {
         config: {
                 name: "spotify",
-                version: "2.8",
+                version: "4.8",
                 author: "MahMUD",
                 role: 0,
                 category: "music",

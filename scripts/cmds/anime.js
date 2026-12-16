@@ -11,7 +11,7 @@ module.exports = {
         config: {
                 name: "anime",
                 aliases: ["anivid", "animevideo"],
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

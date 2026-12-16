@@ -1,7 +1,7 @@
 module.exports = {
         config: {
                 name: "tag",
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 0,
                 role: 0,

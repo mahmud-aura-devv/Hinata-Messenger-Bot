@@ -11,7 +11,7 @@ module.exports = {
   config: {
     name: "poli",
     author: "MahMUD",
-    version: "1.7",
+    version: "3.7",
     cooldowns: 10,
     role: 0,
     category: "Image gen",

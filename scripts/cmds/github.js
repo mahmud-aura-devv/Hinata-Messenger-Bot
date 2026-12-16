@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "github",
                 aliases: ["git"],
-                version: "2.7",
+                version: "4.7",
                 author: "MahMUD",
                 countDown: 10,
                 category: "github",

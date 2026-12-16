@@ -3,7 +3,7 @@ const fs = require("fs-extra");
 module.exports = {
 	config: {
 		name: "restart",
-		version: "1.1",
+		version: "3.1",
 		author: "NTKhang",
 		countDown: 5,
 		role: 2,

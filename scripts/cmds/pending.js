@@ -2,7 +2,7 @@ module.exports = {
         config: {
                 name: "pending",
                 aliases: ["pen", "approve", "পেন্ডিং"],
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

@@ -4,7 +4,7 @@ const path = require("path");
 module.exports = {
         config: {
                 name: "file",
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 2,

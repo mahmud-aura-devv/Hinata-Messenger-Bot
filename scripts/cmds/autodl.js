@@ -9,7 +9,7 @@ const baseApiUrl = async () => {
 module.exports = {
         config: {
                 name: "autodl",
-                version: "2.7",
+                version: "4.7",
                 author: "MahMUD",
                 countDown: 0,
                 role: 0,

@@ -4,7 +4,7 @@ module.exports = {
 	config: {
 		name: "setleave",
 		aliases: ["setl"],
-		version: "1.7",
+		version: "3.7",
 		author: "NTKhang",
 		countDown: 5,
 		role: 0,

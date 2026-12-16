@@ -8,7 +8,7 @@ const baseApiUrl = async () => {
 module.exports = {
         config: {
                 name: "tikedit",
-                version: "3.8",
+                version: "5.8",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

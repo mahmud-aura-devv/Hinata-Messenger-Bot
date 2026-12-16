@@ -4,7 +4,7 @@ module.exports = {
         config: {
                 name: "accept",
                 aliases: ["acp"],
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 5,
                 role: 0,

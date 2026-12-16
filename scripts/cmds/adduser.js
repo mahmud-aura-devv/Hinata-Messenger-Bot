@@ -4,7 +4,7 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 module.exports = {
 	config: {
 		name: "adduser",
-		version: "1.5",
+		version: "3.5",
 		author: "NTKhang",
 		countDown: 5,
 		role: 1,

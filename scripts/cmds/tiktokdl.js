@@ -10,7 +10,7 @@ module.exports = {
         config: {
                 name: "tiktokdl",
                 aliases: ["ttdl", "tikdl"],
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

@@ -7,7 +7,7 @@ module.exports = {
 	config: {
 		name: "customrankcard",
 		aliases: ["crc", "customrank"],
-		version: "1.12",
+		version: "3.12",
 		author: "NTKhang",
 		countDown: 5,
 		role: 0,

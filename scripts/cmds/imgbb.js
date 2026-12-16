@@ -8,7 +8,7 @@ const getBase = async () => {
 module.exports = {
         config: {
                 name: "imgbb",
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,

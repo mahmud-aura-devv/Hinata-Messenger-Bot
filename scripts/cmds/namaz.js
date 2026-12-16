@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "namaz",
                 aliases: ["prayer", "salah", "নামাজ"],
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 countDown: 5,
                 role: 0,

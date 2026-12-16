@@ -5,7 +5,7 @@ function sleep(time) {
 module.exports = {
 	config: {
 		name: "filteruser",
-		version: "1.6",
+		version: "3.6",
 		author: "NTKhang",
 		countDown: 5,
 		role: 1,

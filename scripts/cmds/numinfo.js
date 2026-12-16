@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "numinfo",
                 aliases: ["numberinfo", "numlookup"],
-                version: "1.7",
+                version: "3.7",
                 author: "MahMUD",
                 role: 0,
                 category: "info",

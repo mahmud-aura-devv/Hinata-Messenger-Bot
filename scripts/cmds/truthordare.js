@@ -11,7 +11,7 @@ module.exports = {
   config: {
     name: "truthordare",
     aliases: ["td", "tord"],
-    version: "1.7",
+    version: "3.7",
     author: "MahMUD",
     role: 0,
     category: "game",

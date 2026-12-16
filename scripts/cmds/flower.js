@@ -15,7 +15,7 @@ const response = await axios.get("https://raw.githubusercontent.com/mahmud-aura-
 module.exports = {
   config: {
     name: "flower",
-    version: "1.7",
+    version: "3.7",
     role: 0,
     author: "MahMUD",
     category: "media",
