@@ -16,11 +16,11 @@
   <a href="https://nodejs.org/dist/v26.0.0">
     <img src="https://img.shields.io/badge/Nodejs%20Support-26.x-brightgreen.svg?style=flat-square" alt="Nodejs Support v26">
   </a>
-  <img alt="Repo Size" src="https://img.shields.io/github/repo-size/true-mahmud/Hinata-Messenger-Bot.svg?style=flat-square&label=Size">
-  <img alt="Version" src="https://img.shields.io/badge/dynamic/json?color=brightgreen&label=Version&prefix=v&query=%24.version&url=https://github.com/true-mahmud/Hinata-Messenger-Bot/raw/main/package.json&style=flat-square">
-  <img alt="Visitors" src="https://visitor-badge.laobi.icu/badge?style=flat-square&page_id=true-mahmud/Hinata-Messenger-Bot">
+  <img alt="Repo Size" src="https://img.shields.io/github/repo-size/mahmud-aura-dev/Hinata-Messenger-Bot.svg?style=flat-square&label=Size">
+  <img alt="Version" src="https://img.shields.io/badge/dynamic/json?color=brightgreen&label=Version&prefix=v&query=%24.version&url=https://github.com/mahmud-aura-dev/Hinata-Messenger-Bot/raw/main/package.json&style=flat-square">
+  <img alt="Visitors" src="https://visitor-badge.laobi.icu/badge?style=flat-square&page_id=mahmud-aura-dev/Hinata-Messenger-Bot">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-green?style=flat-square&color=brightgreen">
-  <a href="https://true-mahmud.is-a.dev">
+  <a href="https://mahmud-aura.is-a.dev">
     <img src="https://img.shields.io/badge/Portfolio-mahmud--aura.is--a.dev-blue?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
 </p>
@@ -75,7 +75,7 @@ Switch the bot's response language anytime in `config.json`.
 Hinata Messenger Bot ships with a huge collection of free commands — and the list keeps growing. New commands are added and existing ones get updated day by day.
 
 <p align="center">
-  <a href="https://true-mahmud.is-a.dev/cmds" target="_blank">
+  <a href="https://mahmud-aura.is-a.dev/cmds" target="_blank">
     <img src="https://img.shields.io/badge/Browse%20Free%20Commands-25D366?style=for-the-badge&logo=googlechat&logoColor=white" alt="Free Commands">
   </a>
 </p>
@@ -120,7 +120,7 @@ New to bots? No problem. Watch the step-by-step video tutorial to get Hinata Bot
 Want to see more projects or hire the developer?
 
 <p align="center">
-  <a href="https://true-mahmud.is-a.dev" target="_blank">
+  <a href="https://mahmud-aura.is-a.dev" target="_blank">
     <img src="https://img.shields.io/badge/Visit%20Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio">
   </a>
 </p>
@@ -134,39 +134,50 @@ Built with passion by **MahMUD** — a full-stack developer specializing in Face
 Found a bug? Need a custom feature or a private Messenger bot built for you? Reach out directly!
 
 <div align="left">
-  <a href="https://www.facebook.com/mahmudHINATA" target="_blank">
+  <a href="https://m.me/mahmud.aura.dev" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
   </a>
-  <a href="https://wa.me/8801836298139?text=Hi%20MahMUD%2C%20I%20want%20to%20chat%20with%20you!" target="_blank">
+  <a href="https://www.youtube.com/@mahmud-aura" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+  <a href="https://wa.me/8801836298139" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
   </a>
-  <a href="mailto:mahmudx007@gmail.com?subject=Hello%20MahMUD&body=Hi%20MahMUD!">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  <a href="https://t.me/mahmudaura" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
   </a>
-  <a href="https://true-mahmud.is-a.dev" target="_blank">
+  <a href="https://instagram.com/mahmud__aura" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://mahmud-aura.is-a.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="mailto:mahmudauradev@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
 </div>
 
 ### Scan to Connect
 
-| Facebook | Youtube | WhatsApp | Portfolio | Gmail |
-| :---: | :---: | :---: | :---: | :---: |
-| <a href="https://www.facebook.com/mahmudHINATA"><img src="https://raw.githubusercontent.com/ntkhang03/ntkhang03/main/sources/qr-fb.svg" width="200"/></a><p><b><a href="https://www.facebook.com/mahmudHINATA">MahMUD</a></b></p> | <a href="https://www.youtube.com/@true-mahmud"><img src="https://raw.githubusercontent.com/ntkhang03/ntkhang03/main/sources/qr-ytb.svg" width="200"/></a><p><b><a href="https://www.youtube.com/@true-mahmud">MahMUD</a></b></p> | <a href="https://wa.me/8801836298139"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fwa.me%2F8801836298139&size=200&margin=1&dark=25D366&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F100%2Fwhatsapp--v1.png&centerImageSizeRatio=0.28" width="200"/></a><p><b><a href="https://wa.me/8801836298139">MahMUD</a></b></p> | <a href="https://true-mahmud.is-a.dev"><img src="https://quickchart.io/qr?text=https%3A%2F%2Ftrue-mahmud.is-a.dev%2F&size=200&margin=1&dark=4285F4&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F100%2Fchrome--v1.png&centerImageSizeRatio=0.28" width="200"/></a><p><b><a href="https://true-mahmud.is-a.dev">MahMUD</a></b></p> | <a href="mailto:mahmudx007@gmail.com"><img src="https://quickchart.io/qr?text=mailto%3Amahmudx007%40gmail.com&size=200&margin=1&dark=D14836&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F100%2Fgmail--v1.png&centerImageSizeRatio=0.28" width="200"/></a><p><b><a href="mailto:mahmudx007@gmail.com">MahMUD</a></b></p> |
+| Facebook | YouTube | WhatsApp | Telegram | Instagram | Portfolio |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <a href="https://m.me/mahmud.aura.dev"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fm.me%2Fmahmud.aura.dev&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Ffacebook-new.png&centerImageSizeRatio=0.35" width="200" alt="Facebook QR"/></a><p><b><a href="https://m.me/mahmud.aura.dev">MahMUD</a></b></p> | <a href="https://www.youtube.com/@mahmud-aura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fwww.youtube.com%2F%40mahmud-aura&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fyoutube-play.png&centerImageSizeRatio=0.35" width="200" alt="YouTube QR"/></a><p><b><a href="https://www.youtube.com/@mahmud-aura">MahMUD</a></b></p> | <a href="https://wa.me/8801836298139"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fwa.me%2F8801836298139&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fwhatsapp--v1.png&centerImageSizeRatio=0.35" width="200" alt="WhatsApp QR"/></a><p><b><a href="https://wa.me/8801836298139">MahMUD</a></b></p> | <a href="https://t.me/mahmudaura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Ft.me%2Fmahmudaura&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Ftelegram-app--v1.png&centerImageSizeRatio=0.35" width="200" alt="Telegram QR"/></a><p><b><a href="https://t.me/mahmudaura">MahMUD</a></b></p> | <a href="https://instagram.com/mahmud__aura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Finstagram.com%2Fmahmud__aura&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Finstagram-new--v1.png&centerImageSizeRatio=0.35" width="200" alt="Instagram QR"/></a><p><b><a href="https://instagram.com/mahmud__aura">MahMUD</a></b></p> | <a href="https://mahmud-aura.is-a.dev"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fmahmud-aura.is-a.dev&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fdomain--v1.png&centerImageSizeRatio=0.35" width="200" alt="Portfolio QR"/></a><p><b><a href="https://mahmud-aura.is-a.dev">MahMUD</a></b></p> |
+
+✉️ **Email:** [mahmudauradev@gmail.com](mailto:mahmudauradev@gmail.com)
 
 ---
 
 ## Credits
 
-**Developer:** [MahMUD](https://true-mahmud.is-a.dev)  
+**Developer:** [MahMUD](https://mahmud-aura.is-a.dev)  
 **Project:** Hinata Messenger Bot  
-**GitHub:** [github.com/true-mahmud/Hinata-Messenger-Bot](https://github.com/true-mahmud/Hinata-Messenger-Bot)
+**GitHub:** [github.com/mahmud-aura-dev/Hinata-Messenger-Bot](https://github.com/mahmud-aura-dev/Hinata-Messenger-Bot)
 
 <p align="center">
   <img src="https://i.imgur.com/UM3ekFf.jpeg" width="150px" style="border-radius: 50%;"/>
   <br>
   <b>MahMUD</b><br>
-  <a href="https://true-mahmud.is-a.dev">true-mahmud.is-a.dev</a>
+  <a href="https://mahmud-aura.is-a.dev">mahmud-aura.is-a.dev</a>
 </p>
 
 ---
@@ -179,5 +190,5 @@ Found a bug? Need a custom feature or a private Messenger bot built for you? Rea
 
 <p align="center">
   <b>If this project helped you, please give it a star.</b><br><br>
-  © 2024 <a href="https://true-mahmud.is-a.dev">Mahmud Official</a>. All Rights Reserved. | Licensed under <a href="LICENSE">MIT</a>
+  © 2024 <a href="https://mahmud-aura.is-a.dev">Mahmud Official</a>. All Rights Reserved. | Licensed under <a href="LICENSE">MIT</a>
 </p>
